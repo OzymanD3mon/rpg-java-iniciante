@@ -1,0 +1,23 @@
+# ⚔️ RPG de Console - Batalha de Turnos em Java
+
+Um sistema de batalha procedural em texto desenvolvido em Java. Este projeto foi criado como parte dos meus estudos iniciais na linguagem, focando na aplicação de lógica de programação, laços de repetição e operadores condicionais.
+
+## 📜 Sobre o Projeto
+
+O programa simula um duelo até a morte entre o herói **Abraxas** e o terrível **Pyramid Head**. A batalha ocorre em turnos, onde os personagens trocam dano até que os Pontos de Vida (HP) de um deles chegue a zero.
+
+### 🛠️ Conceitos Aplicados:
+- **Variáveis e Tipos de Dados:** Gerenciamento de HP, nomes e valores de ataque.
+- **Laços de Repetição (`while`):** Manutenção do loop de batalha enquanto ambos os personagens estão vivos.
+- **Operadores Lógicos (`&&`):** Verificação simultânea do estado de vida dos lutadores.
+- **Estruturas Condicionais (`if/else`):** Validação do contra-ataque do monstro e definição do vencedor da batalha.
+
+## 🚀 Tecnologias Utilizadas
+- **Linguagem:** Java
+- **IDE:** Apache NetBeans
+
+## 🎮 Como Executar
+
+1. Clone este repositório em sua máquina local:
+   ```bash
+   git clone [https://github.com/SEU_USUARIO/rpg-java-iniciante.git](https://github.com/SEU_USUARIO/rpg-java-iniciante.git)
