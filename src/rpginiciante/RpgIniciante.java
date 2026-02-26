@@ -6,7 +6,7 @@ package rpginiciante;
 
 /**
  *
- * @author pichau
+ * @author pedro_abraxas
  */
 public class RpgIniciante {
 
@@ -51,3 +51,4 @@ public class RpgIniciante {
     }
     
 }
+
